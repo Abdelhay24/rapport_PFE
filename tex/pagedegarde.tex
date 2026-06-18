@@ -1,0 +1,60 @@
+% ===================== PAGE DE GARDE (COUVERTURE) ====================
+\begin{titlepage}
+\centering
+\thispagestyle{empty}
+
+% --- Logos : décommente quand tu auras déposé les images dans figures/ ---
+\begin{minipage}{0.3\textwidth}
+  \centering
+  % \includegraphics[width=2.5cm]{logo-univ.png}
+  \textit{[logo université]}
+\end{minipage}\hfill
+\begin{minipage}{0.36\textwidth}
+  \centering
+  {\large \textbf{\pays}}\\[2pt]
+  {\small \ministere}\\[2pt]
+  {\small \universite}\\[2pt]
+  {\small \etablissement}
+\end{minipage}\hfill
+\begin{minipage}{0.3\textwidth}
+  \centering
+  % \includegraphics[width=2.5cm]{logo-entreprise.png}
+  \textit{[logo entreprise]}
+\end{minipage}
+
+\vspace{2.5cm}
+
+{\LARGE \textsc{\typeDocument}}\\[1cm]
+
+{\large Présenté en vue de l'obtention du\\[4pt]
+\textbf{Diplôme de \diplome}}\\[1.5cm]
+
+{\large \textbf{Par :}}\\[6pt]
+{\Large \etudiant\ \ifx\matricule\empty\else(\matricule)\fi}\\[1.5cm]
+
+{\Huge \textbf{Thème}}\\[10pt]
+\rule{\textwidth}{1pt}\\[10pt]
+{\LARGE \textbf{\theme}}\\[10pt]
+\rule{\textwidth}{1pt}
+
+\vspace{2cm}
+
+\begin{minipage}{0.45\textwidth}
+  \begin{flushleft}
+  \textbf{Encadré par :}\\[4pt]
+  \encadrantPro\ \textit{(entreprise)}\\
+  \encadrantPedago\ \textit{(université)}
+  \end{flushleft}
+\end{minipage}\hfill
+\begin{minipage}{0.45\textwidth}
+  \begin{flushright}
+  \textbf{Réalisé au sein de :}\\[4pt]
+  \entreprise
+  \end{flushright}
+\end{minipage}
+
+\vfill
+{\large Année universitaire \anneeUniv}
+
+\end{titlepage}
+</content>

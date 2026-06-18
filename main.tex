@@ -1,0 +1,90 @@
+% =====================================================================
+%  RAPPORT DE STAGE DE FIN D'ÉTUDES — Executive Decision Tracking
+%  Compilation : pdflatex main.tex  (x2 pour la table des matières)
+%  ou simplement : latexmk -pdf main.tex
+% =====================================================================
+\documentclass[12pt,a4paper,oneside]{report}
+
+% ----- Encodage & langue -----
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+
+% ----- Mise en page -----
+\usepackage[a4paper,margin=2.5cm,top=3cm,bottom=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+% ----- Graphismes & tableaux -----
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{xcolor}
+
+% ----- Liens & références -----
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  colorlinks=false,
+  pdftitle={Rapport de stage de fin d'études — Executive Decision Tracking},
+  pdfauthor={Étudiant}
+}
+
+% ----- Variables du rapport (à remplir) -----
+\input{tex/variables.tex}
+
+% ----- En-têtes / pieds de page -----
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small \enteteCourt}
+\fancyhead[R]{\small A.U \anneeUniv}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Style des titres de chapitre (Chapitre N \n Titre)
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+
+\begin{document}
+
+% =========================== PARTIE LIMINAIRE =========================
+\input{tex/pagedegarde.tex}
+
+\pagenumbering{roman} % numérotation romaine pour la partie liminaire
+
+\input{tex/preliminaires.tex}  % Dédicace, Remerciements, Résumé, Abstract
+
+\tableofcontents
+\listoffigures
+\listoftables
+\cleardoublepage
+
+% =========================== CORPS DU RAPPORT =========================
+\pagenumbering{arabic}
+
+\input{tex/introduction.tex}
+
+\input{tex/chapitre1.tex}   % Cadre général du projet
+\input{tex/chapitre2.tex}   % Étude fonctionnelle
+\input{tex/chapitre3.tex}   % Technologies & outils
+\input{tex/chapitre4.tex}   % Implémentation
+
+\input{tex/conclusion.tex}
+
+% =========================== FIN =====================================
+\input{tex/annexes.tex}
+
+% Bibliographie (optionnelle)
+% \bibliographystyle{plain}
+% \bibliography{references}
+
+\end{document}
+</content>

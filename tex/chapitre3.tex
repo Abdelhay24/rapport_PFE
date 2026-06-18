@@ -1,0 +1,96 @@
+% ============== CHAPITRE 3 : TECHNOLOGIES ET OUTILS =================
+\chapter{Technologies et outils utilisés}
+
+\textit{Ce chapitre présente l'architecture technique de l'application ainsi que
+l'ensemble des technologies, langages et outils retenus pour sa réalisation, en
+justifiant les choix effectués.}
+
+\section{Architecture de l'application}
+% Tu peux ajouter un schéma d'architecture : figures/architecture.png
+L'application adopte une architecture web de type \textbf{client/serveur}
+découplée, organisée autour de deux composants principaux qui communiquent via
+une API REST et un canal temps réel WebSocket :
+\begin{itemize}
+  \item un \textbf{backend} (côté serveur) développé avec Django et Django REST
+        Framework, qui expose une API sécurisée et gère la logique métier et la
+        persistance des données ;
+  \item un \textbf{frontend} (côté client) développé avec Angular, qui consomme
+        l'API et fournit l'interface utilisateur.
+\end{itemize}
+
+L'ensemble s'appuie sur une base de données PostgreSQL, un cache Redis (qui sert
+également de couche de transport pour les WebSockets), et est conteneurisé avec
+Docker.
+
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=\textwidth]{architecture.png}
+%   \caption{Architecture générale de l'application}
+% \end{figure}
+
+\section{Technologies du backend}
+
+\subsection{Python}
+Python est un langage de programmation multiparadigme, doté d'un typage
+dynamique fort et d'une gestion automatique de la mémoire. Sa syntaxe claire et
+concise en fait un langage productif et facile à maintenir. Il constitue le
+langage principal du backend de l'application.
+
+\subsection{Django et Django REST Framework}
+Django est un framework web Python de haut niveau qui favorise un développement
+rapide et propre, suivant le patron d'architecture MVT (Model--View--Template)
+et intégrant un ORM puissant. Django REST Framework (DRF) est une surcouche qui
+facilite la création d'API REST : sérialisation des données, vues génériques,
+authentification et gestion fine des permissions.
+
+\subsection{Django Channels et WebSocket}
+Django Channels étend Django pour gérer les connexions asynchrones et le
+protocole WebSocket, permettant la diffusion de notifications en temps réel aux
+utilisateurs. Le serveur ASGI (Daphne) prend en charge ces communications.
+
+\subsection{Authentification JWT}
+L'authentification repose sur les jetons JWT (JSON Web Tokens) via la
+bibliothèque \textit{djangorestframework-simplejwt}, assurant une
+authentification sans état (\textit{stateless}) et sécurisée de l'API.
+
+\subsection{WeasyPrint}
+WeasyPrint est une bibliothèque Python permettant de générer des documents PDF à
+partir de gabarits HTML/CSS. Elle est utilisée pour produire les rapports
+exportables de l'application.
+
+\section{Technologies du frontend}
+
+\subsection{Angular}
+Angular est un framework web open source développé par Google, basé sur
+TypeScript. Il permet de construire des applications monopages (SPA) modulaires,
+réactives et maintenables, structurées en composants. Il constitue la couche de
+présentation de l'application.
+
+\section{Base de données et infrastructure}
+
+\subsection{PostgreSQL}
+PostgreSQL est un système de gestion de base de données objet-relationnel
+puissant et open source, reconnu pour sa robustesse, sa fiabilité et sa
+conformité aux standards SQL. Il assure la persistance des données de
+l'application.
+
+\subsection{Redis}
+Redis est un système de stockage de données en mémoire utilisé comme cache et
+comme \textit{channel layer} pour les communications WebSocket, contribuant aux
+performances et au temps réel de l'application.
+
+\subsection{Docker et Docker Compose}
+Docker est une plateforme de conteneurisation permettant d'empaqueter une
+application et ses dépendances dans des conteneurs isolés. Docker Compose
+orchestre l'ensemble des services (base de données, cache, backend, frontend),
+garantissant un environnement reproductible du développement à la production.
+
+\section{Outils de développement et de modélisation}
+% À COMPLÉTER (section 6 du .md) : remplace par les outils réellement utilisés.
+\begin{itemize}
+  \item \textbf{Éditeur / IDE} : [VS Code / PyCharm / WebStorm] ;
+  \item \textbf{Outil de modélisation UML} : [StarUML / draw.io / Lucidchart] ;
+  \item \textbf{Test d'API} : [Postman / Swagger (drf-spectacular)] ;
+  \item \textbf{Gestion de versions} : Git et [GitHub / GitLab].
+\end{itemize}
+</content>

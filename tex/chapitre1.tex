@@ -1,0 +1,140 @@
+% ===================== CHAPITRE 1 : CADRE GÉNÉRAL ====================
+\chapter{Cadre général du projet}
+
+\textit{Ce chapitre présente le contexte général des travaux menés. Nous
+commençons par présenter l'organisme d'accueil, puis nous abordons le projet
+lui-même : sa problématique, ses objectifs, son cahier des charges et sa
+planification.}
+
+\section{Présentation de l'organisme d'accueil}
+
+\subsection{Présentation de \entreprise}
+% À REMPLIR (section 3 du .md) : historique, secteur, année de création, ville.
+\entreprise\ est [\dots]. Créée en [année], elle est spécialisée dans [\dots].
+
+% Liste des activités / services :
+\entreprise\ propose notamment les services suivants :
+\begin{itemize}
+  \item [\dots]
+  \item [\dots]
+  \item [\dots]
+\end{itemize}
+
+\subsection{Références}
+% Optionnel : quelques clients / références de l'entreprise.
+Parmi les références de \entreprise, on peut citer :
+\begin{itemize}
+  \item [\dots]
+\end{itemize}
+
+\subsection{Organigramme}
+% Dépose le schéma dans figures/organigramme.png puis décommente :
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=0.85\textwidth]{organigramme.png}
+%   \caption{Organigramme de \entreprise}
+% \end{figure}
+\textit{[Insérer ici l'organigramme de l'entreprise — figures/organigramme.png]}
+
+\section{Le Projet}
+
+\subsection{Présentation générale du projet}
+% À ADAPTER (section 4 du .md).
+Les nouvelles technologies de l'information occupent aujourd'hui une place
+centrale dans l'organisation et le pilotage des entreprises. La direction
+produit en permanence des décisions qui se déclinent en réunions, tâches et
+rapports d'avancement qu'il faut suivre de manière rigoureuse.
+
+Le projet \textbf{Executive Decision Tracking (EDT)} vise à créer un système
+informatique centralisé permettant de gérer ce suivi de bout en bout :
+enregistrement des décisions, planification des réunions, affectation et suivi
+des tâches, génération de rapports et notifications en temps réel.
+
+\subsection{Problématique}
+% À ADAPTER : décris la situation réelle avant le projet.
+Actuellement, le suivi des décisions et des tâches associées s'effectue à
+l'aide d'outils bureautiques dispersés, principalement des fichiers Excel. Cette
+approche présente plusieurs limites :
+\begin{itemize}
+  \item dispersion et duplication de l'information ;
+  \item absence de traçabilité et d'historique fiable ;
+  \item difficulté de suivi de l'avancement en temps réel ;
+  \item collaboration limitée entre les acteurs ;
+  \item risque d'erreurs et de pertes de données.
+\end{itemize}
+
+Il s'avère donc nécessaire de développer une application web centralisée,
+collaborative et fiable, remplaçant ces outils par une solution unifiée.
+
+\subsection{Objectif du projet}
+L'objectif du projet est de concevoir et développer un système informatique de
+suivi des décisions exécutives automatisant ses principaux processus. Ce
+système doit offrir une solution efficace, conviviale et flexible, répondant
+aux besoins suivants :
+\begin{itemize}
+  \item centraliser les décisions, réunions, tâches et rapports ;
+  \item assurer un suivi de l'avancement en temps réel ;
+  \item sécuriser l'accès selon les rôles des utilisateurs ;
+  \item faciliter la collaboration et la communication entre acteurs ;
+  \item produire des rapports exploitables (export PDF).
+\end{itemize}
+
+\subsection{Élaboration du cahier des charges fonctionnel}
+Afin de mener à bien le projet, une analyse préalable des besoins a permis de
+dégager les fonctionnalités à mettre en place, regroupées dans le tableau
+suivant :
+
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{1.4}
+  \begin{tabular}{|p{4.5cm}|p{9cm}|}
+    \hline
+    \textbf{Module} & \textbf{Fonctionnalités} \\
+    \hline
+    Gestion des utilisateurs &
+      Authentification (JWT), gestion des comptes et des rôles (manager,
+      employé, administrateur). \\
+    \hline
+    Gestion des départements &
+      Création et suivi des directions / départements. \\
+    \hline
+    Gestion des décisions &
+      Enregistrement et suivi des décisions exécutives. \\
+    \hline
+    Gestion des réunions &
+      Planification et suivi des réunions. \\
+    \hline
+    Gestion des tâches &
+      Affectation, suivi de l'avancement et des échéances des tâches. \\
+    \hline
+    Gestion des rapports &
+      Génération et export des rapports au format PDF. \\
+    \hline
+    Notifications &
+      Notifications en temps réel via WebSocket. \\
+    \hline
+  \end{tabular}
+  \caption{Les fonctionnalités de l'application}
+\end{table}
+
+% Corrige/complète ce tableau d'après le vrai périmètre (section 4 du .md).
+
+\subsection{Planification du projet}
+% À ADAPTER : dates réelles du stage + éventuel diagramme de Gantt.
+La réalisation du projet a été planifiée en plusieurs phases :
+\begin{itemize}
+  \item \textbf{Étude et analyse des besoins} : cerner le sujet et délimiter le
+        périmètre fonctionnel ;
+  \item \textbf{Conception} : modélisation UML (cas d'utilisation, diagramme de
+        classes) et des processus métier ;
+  \item \textbf{Développement} : réalisation du backend et du frontend ;
+  \item \textbf{Tests et déploiement} : validation des fonctionnalités et mise
+        en service.
+\end{itemize}
+
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=\textwidth]{gantt.png}
+%   \caption{Diagramme de Gantt du projet}
+% \end{figure}
+</content>

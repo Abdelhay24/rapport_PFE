@@ -1,0 +1,111 @@
+% ================== CHAPITRE 2 : ÉTUDE FONCTIONNELLE =================
+\chapter{Étude fonctionnelle}
+
+\textit{La phase de conception est une étape déterminante. Elle consiste à
+recueillir les besoins, à modéliser l'application et à préparer son
+développement de manière à respecter les attentes des utilisateurs finaux. Dans
+ce chapitre, nous spécifions les besoins fonctionnels (illustrés par un
+diagramme de cas d'utilisation) et non fonctionnels, tout en identifiant les
+différents acteurs, avant de présenter le diagramme BPMN et le diagramme de
+classes.}
+
+\section{Étude de l'existant}
+% À ADAPTER (section 5 du .md).
+Avant la mise en place de l'application, le suivi des décisions, des réunions et
+des tâches s'effectuait principalement à l'aide de fichiers Excel et d'échanges
+par courriel. Cette organisation rendait difficile la centralisation de
+l'information, le suivi de l'avancement et la collaboration entre les acteurs.
+
+La mise en place d'un système d'information centralisé, fiable et accessible en
+temps réel permet de pallier ces limites et de rendre le suivi plus efficace.
+
+\section{Spécification des besoins}
+
+\subsection{Besoins fonctionnels}
+L'application doit permettre de :
+\begin{itemize}
+  \item gérer les utilisateurs et leurs rôles ;
+  \item gérer les départements / directions ;
+  \item enregistrer et suivre les décisions ;
+  \item planifier et suivre les réunions ;
+  \item affecter et suivre les tâches ;
+  \item générer et exporter des rapports (PDF) ;
+  \item notifier les utilisateurs en temps réel.
+\end{itemize}
+
+\subsection{Besoins non fonctionnels}
+\begin{itemize}
+  \item \textbf{Sécurité} : authentification par jeton (JWT) et gestion des
+        droits d'accès selon les rôles ;
+  \item \textbf{Performance} : temps de réponse rapides (mise en cache Redis) ;
+  \item \textbf{Convivialité} : interface ergonomique et intuitive (Angular) ;
+  \item \textbf{Temps réel} : notifications instantanées (WebSocket) ;
+  \item \textbf{Portabilité / maintenabilité} : conteneurisation Docker,
+        architecture modulaire.
+\end{itemize}
+
+\section{Les acteurs du système}
+% Corrige d'après les rôles réels de l'application (section 5 du .md).
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{1.4}
+  \begin{tabular}{|p{4cm}|p{9.5cm}|}
+    \hline
+    \textbf{Acteur} & \textbf{Rôle} \\
+    \hline
+    Manager / Direction &
+      Crée et suit les décisions, planifie les réunions, affecte les tâches,
+      consulte les rapports et tableaux de bord. \\
+    \hline
+    Employé &
+      Consulte les tâches qui lui sont affectées, met à jour leur avancement,
+      reçoit les notifications. \\
+    \hline
+    Administrateur &
+      Gère les utilisateurs, les rôles et les départements ; administre le
+      système. \\
+    \hline
+  \end{tabular}
+  \caption{Les acteurs du système}
+\end{table}
+
+\section{Diagramme de cas d'utilisation}
+Le diagramme de cas d'utilisation est une représentation graphique des
+interactions entre les acteurs et le système. Il permet d'identifier, de
+clarifier et d'organiser les besoins fonctionnels.
+
+\subsection{Cas d'utilisation général}
+% Dépose figures/usecase-general.png (je peux le générer en PlantUML).
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=0.9\textwidth]{usecase-general.png}
+%   \caption{Diagramme de cas d'utilisation général}
+% \end{figure}
+\textit{[Insérer le diagramme de cas d'utilisation général --- figures/usecase-general.png]}
+
+\subsection{Cas d'utilisation détaillés}
+% Un diagramme / description par acteur.
+\textit{[Insérer les diagrammes de cas d'utilisation détaillés par acteur]}
+
+\section{Diagramme de séquence / BPMN}
+% Modélisation d'un processus métier clé (ex : décision -> tâches -> rapport).
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=\textwidth]{bpmn.png}
+%   \caption{Diagramme BPMN du processus de suivi d'une décision}
+% \end{figure}
+\textit{[Insérer le diagramme BPMN / de séquence --- figures/bpmn.png]}
+
+\section{Diagramme de classes}
+Le diagramme de classes décrit la structure statique du système : les classes,
+leurs attributs et les relations entre elles. Il constitue la base du modèle de
+données de l'application.
+
+% Je peux le générer automatiquement depuis tes modèles Django.
+% \begin{figure}[H]
+%   \centering
+%   \includegraphics[width=\textwidth]{diagramme-classes.png}
+%   \caption{Diagramme de classes du système}
+% \end{figure}
+\textit{[Insérer le diagramme de classes --- figures/diagramme-classes.png]}
+</content>
